@@ -41,6 +41,10 @@
             font-size: 40px;
         }
 
+        .hero p {
+            margin-top: 10px;
+        }
+
         .hero button {
             margin-top: 20px;
             padding: 10px 20px;
@@ -50,15 +54,27 @@
             cursor: pointer;
         }
 
-        .about {
+        .about, .skills, .projects, .contact {
             padding: 60px 20px;
             text-align: center;
         }
 
-        .projects {
-            padding: 60px 20px;
+        .skills {
             background: #f9f9f9;
-            text-align: center;
+        }
+
+        .skill-list span {
+            display: inline-block;
+            background: #111;
+            color: #fff;
+            padding: 8px 12px;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .projects {
+            background: #f4f4f4;
         }
 
         .project-card {
@@ -69,9 +85,8 @@
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
 
-        .contact {
-            padding: 60px 20px;
-            text-align: center;
+        .contact p {
+            margin: 8px 0;
         }
 
         footer {
@@ -85,58 +100,72 @@
 </head>
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h2>Abdirahman</h2>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header>
+    <h2>Abdirahman</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <!-- HERO -->
-    <section class="hero">
-        <h1>Hello, I'm Abdirahman 👋</h1>
-        <p>Full Stack Developer</p>
-        <button>Hire Me</button>
-    </section>
+<section class="hero">
+    <h1>Hello, I'm Abdirahman 👋</h1>
+    <p>Full Stack Developer</p>
+    <p>📍 Mogadishu, Somalia</p>
+    <button>Download CV</button>
+</section>
 
-    <!-- ABOUT -->
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>
-            I am a passionate developer learning AI and Web Development.
-            I build websites using HTML, CSS, JavaScript, and Laravel.
-        </p>
-    </section>
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Full Stack Developer with experience in building modern web applications.
+        I specialize in Laravel, JavaScript, and AI integration.
+    </p>
+</section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="projects">
-        <h2>My Projects</h2>
+<section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Laravel</span>
+        <span>PHP</span>
+        <span>MySQL</span>
+        <span>Git</span>
+        <span>API Integration</span>
+    </div>
+</section>
 
-        <div class="project-card">
-            <h3>Project 1</h3>
-            <p>E-commerce website using Laravel</p>
-        </div>
+<section id="projects" class="projects">
+    <h2>My Projects</h2>
 
-        <div class="project-card">
-            <h3>Project 2</h3>
-            <p>Portfolio website</p>
-        </div>
+    <div class="project-card">
+        <h3>E-commerce System</h3>
+        <p>Built using Laravel with payment integration</p>
+    </div>
 
-    </section>
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio to showcase my skills</p>
+    </div>
 
-    <!-- CONTACT -->
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <p>Email: abdirahman@email.com</p>
-    </section>
+</section>
 
-    <footer>
-        <p>© 2026 Abdirahman</p>
-    </footer>
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>📞 Phone: +252 61XXXXXXX</p>
+    <p>📧 Email: your@email.com</p>
+    <p>🌐 GitHub: github.com/yourusername</p>
+    <p>💼 LinkedIn: linkedin.com/in/yourname</p>
+</section>
+
+<footer>
+    <p>© 2026 Abdirahman | All Rights Reserved</p>
+</footer>
 
 </body>
 </html>
